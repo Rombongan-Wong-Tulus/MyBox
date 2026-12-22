@@ -1,0 +1,17 @@
+/vendor/
+/node_modules/
+/public/build/
+/storage/*.key
+/.env
+/.env.backup
+/.phpunit.cache
+/xdebug*
+/backend/vendor/
+/backend/node_modules/
+/backend/public/build/
+/backend/storage/*.key
+/backend/.env
+/backend/.env.backup
+/backend/.phpunit.cache
+.DS_Store
+Thumbs.db
