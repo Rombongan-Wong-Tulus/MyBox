@@ -591,14 +591,16 @@ Format: `<tipe>: <deskripsi singkat>`
 
 ## Tim
 
-| | Nama | Peran | Tanggung jawab |
-|---|---|---|---|
-| <!-- foto --> | <!-- Nama 1 --> ([@github](https://github.com/)) | Backend Lead & Database | ERD, migration, model Eloquent, relasi, seeder, konfigurasi Sanctum |
-| <!-- foto --> | <!-- Nama 2 --> ([@github](https://github.com/)) | Backend API Engineer | Controller API, Form Request, otorisasi publik/privat, uji endpoint |
-| <!-- foto --> | <!-- Nama 3 --> ([@github](https://github.com/)) | Frontend Lead & UI/UX | UI responsif, modal form, state loading/empty/error |
-| <!-- foto --> | <!-- Nama 4 --> ([@github](https://github.com/)) | Frontend API & QR Integration | Fetch API, QR generator, scan kamera, cetak stiker |
+| Foto | Nama | Peran | Tanggung jawab |
+| :---: | :--- | :--- | :--- |
+| <img src="https://avatars.githubusercontent.com/u/182044117?v=4" width="60" style="border-radius: 50%;" alt="Figa Dafa"> | **Figa Dafa**<br>([@figadafa](https://github.com/figadafa)) | Backend Lead & Database | ERD, migration, model Eloquent, relasi, seeder, konfigurasi Sanctum |
+| <img src="https://avatars.githubusercontent.com/u/182043996?v=4" width="60" style="border-radius: 50%;" alt="Dicky Novanda"> | **Dicky Novanda**<br>([@dickynovanda](https://github.com/dickynovanda)) | Backend API Engineer | Controller API, Form Request, otorisasi publik/privat, uji endpoint |
+| <img src="https://avatars.githubusercontent.com/u/96976873?v=4" width="60" style="border-radius: 50%;" alt="Akbar Noviandi"> | **Akbar Noviandi**<br>([@akbarrt](https://github.com/akbarrt)) | Frontend Lead & UI/UX | UI responsif, modal form, state loading/empty/error |
+| <img src="https://avatars.githubusercontent.com/u/97493070?v=4" width="60" style="border-radius: 50%;" alt="Rico Agista"> | **Rico Agista**<br>([@ricoagista](https://github.com/ricoagista)) | Frontend API, QR Integration & DevOps | Fetch API, QR generator, scan kamera, cetak stiker, deployment & konfigurasi server |
 
-Mata kuliah **Pemrograman Web**, Semester Ganjil 2026/2027, Kelas C/D/E. <!-- TODO: tambahkan nama kampus dan dosen pengampu -->
+Mata kuliah **Pemrograman Web**, Semester Ganjil 2026/2027, **Kelas C**.  
+**Universitas Muhammadiyah Malang**  
+Dosen Pengampu: **Christian Sri Kusuma Aditya, S.Kom., M.Kom.**
 
 ## Pemecahan Masalah
 
